@@ -1,0 +1,67 @@
+{% macro cites(ids) %}{% for c in citations(ids) %} {% if c.url %}<a href="{{ c.url }}" style="color:#1d4ed8;font-size:12px">[{{ c.n }}]</a>{% else %}<span style="font-size:12px">[{{ c.n }}]</span>{% endif %}{% endfor %}{% endmacro %}
+{% macro tag(type) %}{% if type == "fact" %}<span style="font-size:11px;color:#166534;background:#dcfce7;padding:1px 5px">Sourced fact</span>{% else %}<span style="font-size:11px;color:#6b21a8;background:#f3e8ff;padding:1px 5px">AI interpretation</span>{% endif %}{% endmacro %}
+{% macro list(items) %}{% if items %}<ul style="padding-left:20px">{% for s in items %}<li style="margin:6px 0">{{ s.text }}{{ cites(s.fact_ids) }} {{ tag(s.type) }}</li>{% endfor %}</ul>{% else %}<p style="color:#6b7280">Nothing the collected evidence supports.</p>{% endif %}{% endmacro %}
+{% macro by_company(items) %}{% for key in keys %}<h3 style="margin-bottom:4px">{{ r.companies[key] }}</h3>{{ list(items | selectattr("company_key", "equalto", key) | list) }}{% endfor %}{% endmacro %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitive analysis: {{ r.companies.company }}</title>
+</head>
+<body style="font-family:Arial,Helvetica,sans-serif;color:#111827;line-height:1.5;max-width:900px;margin:0 auto;padding:16px">
+<h1>Competitive analysis: {{ r.companies.company }}</h1>
+<p>Compared with {{ r.companies.competitor_1 }} and {{ r.companies.competitor_2 }}.{% if r.priorities %} Priorities: {{ r.priorities | join(", ") | replace("_", " ") }}.{% endif %}</p>
+<p>{{ tag("fact") }} is backed by a quote from a numbered source. {{ tag("interpretation") }} is the model's own reasoning.</p>
+
+<h2>Executive summary</h2>
+{{ list(r.executive_summary) }}
+
+<h2>Comparison</h2>
+<table style="border-collapse:collapse;width:100%;font-size:14px">
+<tr style="background:#f3f4f6">
+<th style="border:1px solid #d1d5db;padding:8px;text-align:left">Dimension</th>
+{% for key in keys %}<th style="border:1px solid #d1d5db;padding:8px;text-align:left">{{ r.companies[key] }}</th>{% endfor %}
+</tr>
+{% for row in r.comparison %}
+<tr>
+<td style="border:1px solid #d1d5db;padding:8px;vertical-align:top"><strong>{{ dimensions[row.dimension] }}</strong></td>
+{% for key in keys %}<td style="border:1px solid #d1d5db;padding:8px;vertical-align:top{% if row[key].text == unavailable %};color:#6b7280{% endif %}">{{ row[key].text }}{{ cites(row[key].fact_ids) }}</td>{% endfor %}
+</tr>
+{% if row.meaning %}<tr><td colspan="4" style="border:1px solid #d1d5db;padding:8px;background:#faf5ff"><strong>What it means:</strong> {{ row.meaning }} {{ tag("interpretation") }}</td></tr>{% endif %}
+{% endfor %}
+</table>
+
+<h2>Profiles</h2>
+{{ by_company(r.profiles) }}
+<h2>Key differentiators</h2>
+{{ by_company(r.differentiators) }}
+<h2>Similarities</h2>
+{{ list(r.similarities) }}
+<h2>Strengths</h2>
+{{ by_company(r.strengths) }}
+<h2>Weaknesses</h2>
+{{ by_company(r.weaknesses) }}
+<h2>Market gaps and underserved needs</h2>
+{{ list(r.market_gaps) }}
+<h2>Opportunities</h2>
+{{ list(r.opportunities) }}
+<h2>Threats</h2>
+{{ list(r.threats) }}
+
+<h2>Prioritised recommendations</h2>
+<ol style="padding-left:20px">
+{% for item in r.recommendations %}<li style="margin:10px 0"><strong>[{{ item.priority | capitalize }}] {{ item.action }}</strong><br>{{ item.rationale }}{{ cites(item.fact_ids) }} {{ tag("interpretation") }}</li>{% endfor %}
+</ol>
+
+<h2>Sources</h2>
+<ol style="padding-left:20px;font-size:14px">
+{% for s in r.sources %}<li>{% if s.url %}<a href="{{ s.url }}" style="color:#1d4ed8">{{ s.title or s.url }}</a> ({{ r.companies[s.company_key] }}, read {{ s.fetched_at[:10] }}){% else %}Description provided by the customer, not independently checked{% endif %}</li>{% endfor %}
+</ol>
+
+<h2>Limitations</h2>
+<ul style="padding-left:20px;font-size:14px">
+{% for item in r.limitations %}<li>{{ item }}</li>{% endfor %}
+</ul>
+</body>
+</html>

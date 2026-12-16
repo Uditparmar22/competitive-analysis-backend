@@ -1,0 +1,1261 @@
+{
+  "analysis_id": "cca75e18-75c9-424e-bc6d-868fede811f8",
+  "generated_at": "2026-12-16T12:12:33.542124+00:00",
+  "facts": [
+    {
+      "id": "F1",
+      "quote": "Email marketing Market your products and services using email marketing features built for creators",
+      "dimension": "products_features",
+      "source_id": "S6",
+      "statement": "Kit offers email marketing features built for creators to market their products and services.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F2",
+      "quote": "Run a paid newsletter Earn recurring income with newsletter subscriptions",
+      "dimension": "products_features",
+      "source_id": "S6",
+      "statement": "Kit allows creators to run a paid newsletter and earn recurring income with newsletter subscriptions.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F3",
+      "quote": "Automate your marketing Set up welcome sequences, launches, and nurture campaigns that run 24/7 while you create",
+      "dimension": "products_features",
+      "source_id": "S6",
+      "statement": "Kit enables creators to set up welcome sequences, launches, and nurture campaigns that run 24/7.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F4",
+      "quote": "Sell digital products Simple product pages, automated fulfillment, and low transaction fees",
+      "dimension": "products_features",
+      "source_id": "S6",
+      "statement": "Kit provides simple product pages, automated fulfillment, and low transaction fees for selling digital products.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F5",
+      "quote": "Write emails once that keep selling for years with Visual Automations.",
+      "dimension": "products_features",
+      "source_id": "S6",
+      "statement": "Kit features Visual Automations so users can write emails once that keep selling for years.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F6",
+      "quote": "Connect Kit to any AI tool to ask questions about your entire business, then tag subscribers, draft emails, and schedule sends in the same conversation.",
+      "dimension": "products_features",
+      "source_id": "S6",
+      "statement": "Kit connects to AI tools via Kit MCP to ask business questions, tag subscribers, draft emails, and schedule sends.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F7",
+      "quote": "$0 /mo Free—up to 10,000 subscribers For 1,000 email subscribers",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "The Free plan costs $0 per month and supports up to 10,000 subscribers.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F8",
+      "quote": "$ 33 /mo $ 390 billed annually — Save $ 78 per year For 1,000 email subscribers",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "The Creator plan costs $33 per month or $390 billed annually for 1,000 email subscribers.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F9",
+      "quote": "$ 66 /mo $ 790 billed annually — Save $ 158 per year For 1,000 email subscribers",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "The Pro plan costs $66 per month or $790 billed annually for 1,000 email subscribers.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F10",
+      "quote": "Monthly Annual—save 17%",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "Choosing annual billing saves 17% compared to monthly billing.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F11",
+      "quote": "Kit is the email marketing platform trusted by 550,000+ creator business owners",
+      "dimension": "target_customers",
+      "source_id": "S6",
+      "statement": "Kit is trusted by over 550,000 creator business owners.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F12",
+      "quote": "Kit for Artists Authors Bloggers Coaches Course creators Marketers Musicians Newsletter creators Podcasters YouTubers",
+      "dimension": "target_customers",
+      "source_id": "S6",
+      "statement": "Kit serves artists, authors, bloggers, coaches, course creators, marketers, musicians, newsletter creators, podcasters, and YouTubers.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F13",
+      "quote": "Kit (formerly ConvertKit) is an email marketing and newsletter platform that helps creators turn audience insights into revenue.",
+      "dimension": "positioning",
+      "source_id": "S6",
+      "statement": "Kit is an email marketing and newsletter platform designed to help creators turn audience insights into revenue.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F14",
+      "quote": "The email platform for creator business owners",
+      "dimension": "positioning",
+      "source_id": "S6",
+      "statement": "Kit positions itself as the email platform for creator business owners.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F15",
+      "quote": "See who's reading, clicking, and buying in more detail than any other email platform",
+      "dimension": "differentiators",
+      "source_id": "S6",
+      "statement": "Kit allows users to see who is reading, clicking, and buying in more detail than other email platforms.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F16",
+      "quote": "Kit Studios Professional recording studios for Kit creators",
+      "dimension": "differentiators",
+      "source_id": "S6",
+      "statement": "Kit offers professional recording studios across the country for Kit creators.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F17",
+      "quote": "14-day free trial. No credit card required. Migration included.",
+      "dimension": "go_to_market",
+      "source_id": "S6",
+      "statement": "Kit offers a 14-day free trial with no credit card required and included migration.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F18",
+      "quote": "Migration is included with every paid Kit plan.",
+      "dimension": "go_to_market",
+      "source_id": "S6",
+      "statement": "Free migration is included with every paid Kit plan.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F19",
+      "quote": "Partner with other creators in your niche or city to grow your email lists faster.",
+      "dimension": "go_to_market",
+      "source_id": "S6",
+      "statement": "The Creator Network allows creators to partner with others in their niche or city to grow their email lists faster.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F20",
+      "quote": "We power single individuals and enterprise-grade businesses without compromising on either.",
+      "dimension": "target_customers",
+      "source_id": "S1",
+      "statement": "Buttondown supports both individual creators and enterprise-grade businesses.",
+      "company_key": "company"
+    },
+    {
+      "id": "F21",
+      "quote": "No matter if you’re just getting started with a side hobby or you have an audience of millions, Buttondown will meet your needs.",
+      "dimension": "target_customers",
+      "source_id": "S1",
+      "statement": "Buttondown is built to serve individuals with side hobbies up to creators with millions of subscribers.",
+      "company_key": "company"
+    },
+    {
+      "id": "F22",
+      "quote": "Buttondown makes it easy for HOAs and condo associations to manage their members and send newsletters.",
+      "dimension": "target_customers",
+      "source_id": "S4",
+      "statement": "HOAs and condo associations use Buttondown to send newsletters and manage members.",
+      "company_key": "company"
+    },
+    {
+      "id": "F23",
+      "quote": "Internal newsletters The best tool for keeping your growing team on top of what's happening in your company.",
+      "dimension": "target_customers",
+      "source_id": "S4",
+      "statement": "Buttondown serves customers who want to send internal company newsletters to their teams.",
+      "company_key": "company"
+    },
+    {
+      "id": "F24",
+      "quote": "Buttondown will cost you: Absolutely nothing for your first 100 subscribers.",
+      "dimension": "pricing",
+      "source_id": "S2",
+      "statement": "Buttondown costs nothing for your first 100 subscribers.",
+      "company_key": "company"
+    },
+    {
+      "id": "F25",
+      "quote": "Tagging & segmentation +$ 9 /month Paid subscriptions +$ 9 /month Comments and surveys +$ 9 /month Analytics +$ 9 /month RSS-to-email support +$ 9 /month Sponsorships +$ 29 /month Email attachments +$ 9 /month Archives on a custom domain +$ 29 /month Multiple newsletters +$ 29 /month Automations +$ 29 /month Whitelabeling +$ 79 /month Teams +$ 79 /month",
+      "dimension": "pricing",
+      "source_id": "S2",
+      "statement": "Buttondown offers various add-ons ranging from $9/month to $79/month.",
+      "company_key": "company"
+    },
+    {
+      "id": "F26",
+      "quote": "Are you registered as a 501(c)(3) non-profit (or your country's equivalent)? You can get a 50% discount on your plan.",
+      "dimension": "pricing",
+      "source_id": "S2",
+      "statement": "Registered 501(c)(3) non-profits or international equivalents receive a 50% plan discount.",
+      "company_key": "company"
+    },
+    {
+      "id": "F27",
+      "quote": "We charge for active subscribers — you only pay for the people who are actively receiving your emails.",
+      "dimension": "pricing",
+      "source_id": "S2",
+      "statement": "Buttondown charges specifically for active subscribers.",
+      "company_key": "company"
+    },
+    {
+      "id": "F28",
+      "quote": "All of these prices assume that you're sending at most one email a day to your entire subscriber base. If you're sending more than that, you'll need to contact us and we can talk about what usage-based pricing would look like for you.",
+      "dimension": "pricing",
+      "source_id": "S2",
+      "statement": "Buttondown's listed standard prices assume a maximum sending frequency of one email per day to your subscriber base.",
+      "company_key": "company"
+    },
+    {
+      "id": "F29",
+      "quote": "And we don’t take fees from your paid subscribers .",
+      "dimension": "pricing",
+      "source_id": "S1",
+      "statement": "Buttondown takes no fee cut from your paid subscribers.",
+      "company_key": "company"
+    },
+    {
+      "id": "F30",
+      "quote": "That’s why we offer one-click concierge migration for your whole list, no matter how large it may be.",
+      "dimension": "products_features",
+      "source_id": "S1",
+      "statement": "Buttondown provides a one-click concierge migration service for subscriber lists.",
+      "company_key": "company"
+    },
+    {
+      "id": "F31",
+      "quote": "Our editor supports native Markdown for you to write emails faster & with fewer errors.",
+      "dimension": "products_features",
+      "source_id": "S3",
+      "statement": "Buttondown features an editor with native Markdown support.",
+      "company_key": "company"
+    },
+    {
+      "id": "F32",
+      "quote": "Set up a paywall for your paid content. And if you don't want them for whatever reason, you can turn them off, and just stick to sending email.",
+      "dimension": "products_features",
+      "source_id": "S3",
+      "statement": "Buttondown allows setting up paywalls for archives or turning archives off completely.",
+      "company_key": "company"
+    },
+    {
+      "id": "F33",
+      "quote": "Buttondown's built-in comments interface gives your favorite readers a place to talk with each other and stay connected with you.",
+      "dimension": "products_features",
+      "source_id": "S3",
+      "statement": "Buttondown includes a built-in comments feature for readers.",
+      "company_key": "company"
+    },
+    {
+      "id": "F34",
+      "quote": "Supercharge your newsletter with our well-documented, webhook-filled REST API – whatever you can do on the app, you can do there.",
+      "dimension": "products_features",
+      "source_id": "S3",
+      "statement": "Buttondown offers a webhook-filled REST API.",
+      "company_key": "company"
+    },
+    {
+      "id": "F35",
+      "quote": "Draft, schedule, and analyze emails without leaving your terminal.",
+      "dimension": "products_features",
+      "source_id": "S3",
+      "statement": "Buttondown offers a command-line interface to draft, schedule, and analyze emails.",
+      "company_key": "company"
+    },
+    {
+      "id": "F36",
+      "quote": "Buttondown is the last email platform you'll switch to.",
+      "dimension": "positioning",
+      "source_id": "S1",
+      "statement": "Buttondown positions itself as the final email platform users will switch to.",
+      "company_key": "company"
+    },
+    {
+      "id": "F37",
+      "quote": "Got a large team? Invite everybody & collaborate on larger initiatives – with no per-seat charge.",
+      "dimension": "differentiators",
+      "source_id": "S1",
+      "statement": "Buttondown does not charge per-seat when collaborating with team members.",
+      "company_key": "company"
+    },
+    {
+      "id": "F38",
+      "quote": "Buttondown doesn't take a cut: you keep 100% of every sponsorship (minus Stripe's processing fee).",
+      "dimension": "differentiators",
+      "source_id": "S3",
+      "statement": "Buttondown takes zero cut from newsletter sponsorships.",
+      "company_key": "company"
+    },
+    {
+      "id": "F39",
+      "quote": "Buttondown offers a variety of tracking and analytics options to help you better-understand your audience, but all tracking is opt-in.",
+      "dimension": "differentiators",
+      "source_id": "S5",
+      "statement": "All tracking and analytics on Buttondown are strictly opt-in.",
+      "company_key": "company"
+    },
+    {
+      "id": "F40",
+      "quote": "That’s why we offer one-click concierge migration for your whole list, no matter how large it may be. Just create your account for free, contact us , and we’ll get you migrated within one business day.",
+      "dimension": "go_to_market",
+      "source_id": "S1",
+      "statement": "Buttondown wins migrating users by offering free list migration within one business day after creating a free account.",
+      "company_key": "company"
+    },
+    {
+      "id": "F41",
+      "quote": "Free The basics for creators just getting started. $0 Free forever",
+      "dimension": "pricing",
+      "source_id": "S11",
+      "statement": "The Free plan costs $0 and is free forever for creators just getting started.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F42",
+      "quote": "Lite For those ready to grow faster and start monetizing. $49 /mo Yearly billing",
+      "dimension": "pricing",
+      "source_id": "S11",
+      "statement": "The Lite plan costs $49 per month under yearly billing.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F43",
+      "quote": "Pro Most Popular For creators and brands scaling content-led business. $95 /mo Yearly billing",
+      "dimension": "pricing",
+      "source_id": "S11",
+      "statement": "The Pro plan costs $95 per month under yearly billing.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F44",
+      "quote": "Enterprise For those with advanced security, support, and infrastructure needs. Custom Contact sales",
+      "dimension": "pricing",
+      "source_id": "S11",
+      "statement": "The Enterprise plan offers custom pricing for advanced security, support, and infrastructure needs.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F45",
+      "quote": "Subscribers, Free, Up to 2,500 Subscribers, Lite, Up to 100,000 Subscribers, Pro, Up to 250,000 Subscribers, Enterprise, Custom",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "Subscriber volume limits are up to 2,500 on Free, up to 100,000 on Lite, up to 250,000 on Pro, and custom on Enterprise.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F46",
+      "quote": "beehiiv takes 0% of your paid subscription and digital product revenue. You keep what you earn, minus Stripe's standard processing fee of 2.9% + $0.30 per transaction.",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "beehiiv charges a 0% take rate on paid subscription and digital product revenue.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F47",
+      "quote": "Creators & Publishers Publisher of a newsletter, podcast, or digital product",
+      "dimension": "target_customers",
+      "source_id": "S11",
+      "statement": "beehiiv targets publishers of newsletters, podcasts, or digital products.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F48",
+      "quote": "Newsletter Business Established audiences (75k+ subscribers)",
+      "dimension": "target_customers",
+      "source_id": "S11",
+      "statement": "beehiiv targets newsletter businesses with established audiences of 75,000+ subscribers.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F49",
+      "quote": "Media Companies Editorial brands and newsrooms with a content portfolio",
+      "dimension": "target_customers",
+      "source_id": "S11",
+      "statement": "beehiiv targets media companies, including editorial brands and newsrooms with content portfolios.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F50",
+      "quote": "Marketing Teams Marketers nurturing an audience to drive pipeline or revenue",
+      "dimension": "target_customers",
+      "source_id": "S11",
+      "statement": "beehiiv targets marketing teams nurturing an audience to drive pipeline or revenue.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F51",
+      "quote": "Write and design newsletters that match your brand with a fast editor, beautiful templates, and AI that's actually helpful.",
+      "dimension": "products_features",
+      "source_id": "S11",
+      "statement": "beehiiv offers an editor with templates and AI assistance to create and design newsletters.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F52",
+      "quote": "Publish once and automatically send episodes to Spotify, Apple Podcasts, Overcast, and more.",
+      "dimension": "products_features",
+      "source_id": "S11",
+      "statement": "beehiiv automatically distributes podcast episodes to platforms like Spotify, Apple Podcasts, and Overcast.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F53",
+      "quote": "Create and sell digital products once, automate delivery, and keep every dollar you earn.",
+      "dimension": "products_features",
+      "source_id": "S11",
+      "statement": "beehiiv allows users to create, sell, and automatically deliver digital products.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F54",
+      "quote": "Seamlessly connect with high-quality advertisers through the beehiiv Ad Network.",
+      "dimension": "products_features",
+      "source_id": "S11",
+      "statement": "beehiiv includes an Ad Network to connect publishers with advertisers.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F55",
+      "quote": "Launch a fully branded community inside beehiiv. Create spaces, spark discussions, and turn engagement into revenue and retention.",
+      "dimension": "products_features",
+      "source_id": "S11",
+      "statement": "beehiiv enables users to launch branded communities with spaces and discussion boards.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F56",
+      "quote": "Create beautiful, AI-powered websites and on-brand landing pages that help you attract visitors and turn attention into revenue.",
+      "dimension": "products_features",
+      "source_id": "S11",
+      "statement": "beehiiv provides an AI-powered website builder for creating websites and landing pages without coding.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F57",
+      "quote": "Get started for free. No credit card required.",
+      "dimension": "go_to_market",
+      "source_id": "S11",
+      "statement": "beehiiv lets users sign up and start for free without requiring a credit card.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F58",
+      "quote": "Become an affiliate partner Earn up to 60% commission on every sale",
+      "dimension": "go_to_market",
+      "source_id": "S11",
+      "statement": "beehiiv has an affiliate partner program offering up to 60% commission on sales.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F59",
+      "quote": "Lite and Pro include a free trial so you can use paid features before you subscribe.",
+      "dimension": "go_to_market",
+      "source_id": "S12",
+      "statement": "beehiiv offers free trials for its Lite and Pro paid plans.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F60",
+      "quote": "Now, beehiiv is the newsletter-first platform helping creators and brands grow beyond the inbox with websites, podcasts, communities, subscriptions, digital products, and the industry's largest native ad network.",
+      "dimension": "positioning",
+      "source_id": "S15",
+      "statement": "beehiiv positions itself as a newsletter-first platform for creators and brands to grow with websites, podcasts, communities, subscriptions, digital products, and an ad network.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F61",
+      "quote": "beehiiv was founded in 2021 by early employees at Morning Brew who helped turn a newsletter into a major media company and saw the power of owning an audience firsthand.",
+      "dimension": "differentiators",
+      "source_id": "S15",
+      "statement": "beehiiv was founded by early Morning Brew employees.",
+      "company_key": "competitor_2"
+    }
+  ],
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://buttondown.com/",
+      "kind": "web",
+      "title": "Buttondown — Newsletter software for people like you",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S2",
+      "url": "https://buttondown.com/pricing",
+      "kind": "web",
+      "title": "Buttondown: Pricing",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S3",
+      "url": "https://buttondown.com/features",
+      "kind": "web",
+      "title": "Buttondown Email Newsletter Features — Buttondown",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S4",
+      "url": "https://buttondown.com/use-cases",
+      "kind": "web",
+      "title": "Buttondown Email Newsletter Use Cases — Buttondown",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S5",
+      "url": "https://buttondown.com/about",
+      "kind": "web",
+      "title": "About Us — Buttondown",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S6",
+      "url": "https://kit.com/",
+      "kind": "web",
+      "title": "Kit: The Platform for Creators - Email Marketing, Automation & Newsletters to Grow Your Business",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S7",
+      "url": "https://kit.com/pricing",
+      "kind": "web",
+      "title": "Flexible Pricing Plans for Every Stage of Your Creator Business",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S8",
+      "url": "https://kit.com/features",
+      "kind": "web",
+      "title": "Email Marketing, Newsletter, Automation & Creator Tools | Kit",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S9",
+      "url": "https://kit.com/use-cases/artists",
+      "kind": "web",
+      "title": "Email Marketing & Newsletters for Artists & Creators | Kit",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S10",
+      "url": "https://kit.com/about",
+      "kind": "web",
+      "title": "Meet the People Behind Kit | Our Team",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.beehiiv.com/",
+      "kind": "web",
+      "title": "Newsletter Platform: Create Newsletters and Websites - beehiiv",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.beehiiv.com/pricing",
+      "kind": "web",
+      "title": "Pricing - beehiiv — The newsletter platform built for growth",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S13",
+      "url": "https://www.beehiiv.com/features/mcp",
+      "kind": "web",
+      "title": "beehiiv MCP – Connect Your Newsletter to AI",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S14",
+      "url": "https://www.beehiiv.com/case-studies",
+      "kind": "web",
+      "title": "Case Studies - beehiiv",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S15",
+      "url": "https://www.beehiiv.com/about",
+      "kind": "web",
+      "title": "About - beehiiv",
+      "fetched_at": "2026-12-16T12:10:27.699000Z",
+      "company_key": "competitor_2"
+    }
+  ],
+  "threats": [
+    {
+      "text": "Kit's free tier of up to 10,000 subscribers and beehiiv's free tier of up to 2,500 subscribers pose a major barrier to early-stage creator adoption on Buttondown.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F7",
+        "F24",
+        "F41",
+        "F45"
+      ]
+    },
+    {
+      "text": "beehiiv and Kit offer turnkey monetization through built-in ad networks and digital product sales that attract creators wanting immediate revenue.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F4",
+        "F53",
+        "F54"
+      ]
+    },
+    {
+      "text": "beehiiv's 60% affiliate commission creates strong viral channel distribution that could crowd out Buttondown's visibility.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F58"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "text": "Buttondown powers individuals and enterprise organizations ranging from side hobbies to audiences of millions.",
+      "type": "fact",
+      "fact_ids": [
+        "F20",
+        "F21"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Buttondown provides technical tools such as native Markdown, a REST API, and a command-line interface.",
+      "type": "fact",
+      "fact_ids": [
+        "F31",
+        "F34",
+        "F35"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Buttondown emphasizes privacy-first defaults and flexible pricing with active-subscriber billing and no per-seat fees.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F27",
+        "F37",
+        "F39"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Kit is an email marketing platform trusted by over 550,000 creator business owners.",
+      "type": "fact",
+      "fact_ids": [
+        "F11",
+        "F14"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Kit provides Visual Automations, digital product commerce, paid newsletter subscriptions, and AI integration via Kit MCP.",
+      "type": "fact",
+      "fact_ids": [
+        "F2",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "beehiiv is a newsletter-first platform founded by early Morning Brew employees.",
+      "type": "fact",
+      "fact_ids": [
+        "F60",
+        "F61"
+      ],
+      "company_key": "competitor_2"
+    },
+    {
+      "text": "beehiiv features podcast distribution, a native Ad Network, an AI website builder, and branded community spaces.",
+      "type": "fact",
+      "fact_ids": [
+        "F52",
+        "F54",
+        "F55",
+        "F56"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "companies": {
+    "company": "Buttondown",
+    "competitor_1": "Kit",
+    "competitor_2": "beehiiv"
+  },
+  "strengths": [
+    {
+      "text": "Buttondown only charges for active subscribers and takes no fees from paid subscriptions or newsletter sponsorships.",
+      "type": "fact",
+      "fact_ids": [
+        "F27",
+        "F29",
+        "F38"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Buttondown delivers fast onboarding by migrating lists within one business day.",
+      "type": "fact",
+      "fact_ids": [
+        "F40"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Kit supports up to 10,000 subscribers on its $0 per month Free plan.",
+      "type": "fact",
+      "fact_ids": [
+        "F7"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Kit facilitates subscriber list growth through its peer Creator Network.",
+      "type": "fact",
+      "fact_ids": [
+        "F19"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "beehiiv offers extensive multi-channel monetization features including an Ad Network, digital product checkout, and community spaces.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F53",
+        "F54",
+        "F55"
+      ],
+      "company_key": "competitor_2"
+    },
+    {
+      "text": "beehiiv drives viral acquisition using an affiliate program that pays up to 60% commission.",
+      "type": "fact",
+      "fact_ids": [
+        "F58"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "comparison": [
+    {
+      "company": {
+        "text": "Provides an editor with native Markdown support, a webhook-filled REST API, a command-line interface, paywalled archives, built-in comments, and one-click concierge migration.",
+        "fact_ids": [
+          "F30",
+          "F31",
+          "F32",
+          "F33",
+          "F34",
+          "F35"
+        ]
+      },
+      "meaning": "Competitors focus on multimedia creator suites and ad networks, whereas Buttondown leads on developer workflows and core writing efficiency.",
+      "dimension": "products_features",
+      "competitor_1": {
+        "text": "Offers creator email marketing features, paid newsletters, automated welcome/nurture campaigns, digital product sales, Visual Automations, and Kit MCP AI connections.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6"
+        ]
+      },
+      "competitor_2": {
+        "text": "Features a template-driven editor with AI, podcast distribution, digital product selling, native Ad Network, branded communities, and an AI-powered website builder.",
+        "fact_ids": [
+          "F51",
+          "F52",
+          "F53",
+          "F54",
+          "F55",
+          "F56"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Powers single individuals and enterprise businesses, hobbyists up to millions of subscribers, HOAs, condo associations, and internal company newsletter teams.",
+        "fact_ids": [
+          "F20",
+          "F21",
+          "F22",
+          "F23"
+        ]
+      },
+      "meaning": "Kit and beehiiv heavily target commercial creators and media operations, leaving room for Buttondown to win internal corporate communicators, developer niches, and residential associations.",
+      "dimension": "target_customers",
+      "competitor_1": {
+        "text": "Serves over 550,000 creator business owners including artists, authors, bloggers, coaches, course creators, marketers, musicians, newsletter creators, podcasters, and YouTubers.",
+        "fact_ids": [
+          "F11",
+          "F12"
+        ]
+      },
+      "competitor_2": {
+        "text": "beehiiv targets publishers of newsletters, podcasts, or digital products. Newsletter Business Established audiences (75k+ subscribers). beehiiv targets media companies, including editorial brands and newsrooms with content portfolios. beehiiv targets marketing teams nurturing an audience to drive pipeline or revenue.",
+        "fact_ids": [
+          "F47",
+          "F48",
+          "F49",
+          "F50"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Free for the first 100 subscribers, charges only for active subscribers, takes no cut on paid subscribers, offers modular add-ons from $9/month to $79/month, and gives 50% off to 501(c)(3) non-profits.",
+        "fact_ids": [
+          "F24",
+          "F25",
+          "F26",
+          "F27",
+          "F29"
+        ]
+      },
+      "meaning": "Buttondown's free cap of 100 subscribers is far lower than Kit's 10,000 or beehiiv's 2,500, but Buttondown offers unique value with active-only billing and modular add-ons.",
+      "dimension": "pricing",
+      "competitor_1": {
+        "text": "Free plan costs $0/month for up to 10,000 subscribers; Creator plan costs $33/month or $390/year for 1,000 subscribers; Pro plan costs $66/month or $790/year for 1,000 subscribers; 17% annual discount.",
+        "fact_ids": [
+          "F7",
+          "F8",
+          "F9",
+          "F10"
+        ]
+      },
+      "competitor_2": {
+        "text": "Free plan costs $0 up to 2,500 subscribers; Lite costs $49/month billed yearly up to 100,000 subscribers; Pro costs $95/month billed yearly up to 250,000 subscribers; custom Enterprise; 0% take rate on paid subscriptions and digital products.",
+        "fact_ids": [
+          "F41",
+          "F42",
+          "F43",
+          "F44",
+          "F45",
+          "F46"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Positions as the final email platform users will switch to.",
+        "fact_ids": [
+          "F36"
+        ]
+      },
+      "meaning": "Buttondown frames itself as an enduring, reliable email home, while competitors position as revenue engines and multimedia ecosystems.",
+      "dimension": "positioning",
+      "competitor_1": {
+        "text": "Positions as the email platform for creator business owners helping turn audience insights into revenue.",
+        "fact_ids": [
+          "F13",
+          "F14"
+        ]
+      },
+      "competitor_2": {
+        "text": "Positions as the newsletter-first platform helping creators and brands grow beyond the inbox with websites, podcasts, communities, and advertising.",
+        "fact_ids": [
+          "F60"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Buttondown does not charge per-seat when collaborating with team members. Buttondown takes zero cut from newsletter sponsorships. All tracking and analytics on Buttondown are strictly opt-in.",
+        "fact_ids": [
+          "F37",
+          "F38",
+          "F39"
+        ]
+      },
+      "meaning": "Buttondown can capture privacy-conscious users and larger teams who dislike per-seat charges, while competitors rely on media pedigree and physical or analytics perks.",
+      "dimension": "differentiators",
+      "competitor_1": {
+        "text": "Provides deeper reader and buyer detail than other platforms and offers physical recording studios for creators.",
+        "fact_ids": [
+          "F15",
+          "F16"
+        ]
+      },
+      "competitor_2": {
+        "text": "Founded in 2021 by early Morning Brew employees who grew a major media company.",
+        "fact_ids": [
+          "F61"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Offers free one-click concierge list migration within one business day after creating a free account.",
+        "fact_ids": [
+          "F40"
+        ]
+      },
+      "meaning": "Competitors utilize viral growth levers like affiliate rewards and creator recommendation networks, whereas Buttondown emphasizes white-glove onboarding speed.",
+      "dimension": "go_to_market",
+      "competitor_1": {
+        "text": "Offers a 14-day free trial with no credit card required, included migration with every paid plan, and the Creator Network for list growth partnerships.",
+        "fact_ids": [
+          "F17",
+          "F18",
+          "F19"
+        ]
+      },
+      "competitor_2": {
+        "text": "Lets users start free with no credit card, provides free trials for paid plans, and maintains an affiliate program with up to 60% commission.",
+        "fact_ids": [
+          "F57",
+          "F58",
+          "F59"
+        ]
+      }
+    }
+  ],
+  "priorities": [
+    "pricing",
+    "target_customers"
+  ],
+  "weaknesses": [
+    {
+      "text": "Buttondown's free plan only covers the first 100 subscribers, which is substantially lower than competitors' free limits.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F7",
+        "F24",
+        "F41",
+        "F45"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Buttondown's standard listed prices assume a limit of at most one email per day to the entire subscriber base.",
+      "type": "fact",
+      "fact_ids": [
+        "F28"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Kit charges $33 per month or $66 per month at the 1,000 subscriber tier on paid plans.",
+      "type": "fact",
+      "fact_ids": [
+        "F8",
+        "F9"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Terminal CLI or webhook-based developer workflows were not mentioned on the pages reviewed for Kit.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F1",
+        "F3",
+        "F6"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "beehiiv's paid plans start at $49 per month under yearly billing for Lite and $95 per month under yearly billing for Pro.",
+      "type": "fact",
+      "fact_ids": [
+        "F42",
+        "F43"
+      ],
+      "company_key": "competitor_2"
+    },
+    {
+      "text": "Non-profit specific discounts were not mentioned on the pages reviewed for beehiiv.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F41",
+        "F42",
+        "F43",
+        "F44"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "limitations": [
+    "Research covers each company's official website only, so it reflects what the companies say about themselves.",
+    "Pages are read without running JavaScript, so content loaded by scripts may be missing.",
+    "Only the first part of https://kit.com/ was read because the page is long.",
+    "Only the first part of https://kit.com/pricing was read because the page is long.",
+    "Only the first part of https://kit.com/features was read because the page is long.",
+    "Only the first part of https://www.beehiiv.com/ was read because the page is long.",
+    "Only the first part of https://www.beehiiv.com/case-studies was read because the page is long."
+  ],
+  "market_gaps": [
+    {
+      "text": "Internal organizational communication and residential associations like HOAs are neglected by creator-focused platforms.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F12",
+        "F22",
+        "F23",
+        "F47",
+        "F48"
+      ]
+    },
+    {
+      "text": "Privacy-centric publishing with opt-in tracking is unaddressed by competitors that highlight granular tracking of reader clicks and buying habits.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F15",
+        "F39"
+      ]
+    },
+    {
+      "text": "Teams collaborating on newsletters face friction when platforms attach pricing to seats or advanced enterprise tiers.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F37",
+        "F44"
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "text": "Buttondown, Kit, and beehiiv all provide support or functionality for paid subscription newsletters.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F2",
+        "F25",
+        "F46"
+      ]
+    },
+    {
+      "text": "Buttondown, Kit, and beehiiv all offer list migration services or assistance to bring over existing subscribers.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F17",
+        "F18",
+        "F30",
+        "F40"
+      ]
+    },
+    {
+      "text": "Both Buttondown and beehiiv take a 0% fee cut on subscriber revenue.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F29",
+        "F46"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "text": "Buttondown can capture developer-centric writers, technical blogs, and engineering teams using native Markdown, CLI tools, and REST APIs.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F31",
+        "F34",
+        "F35"
+      ]
+    },
+    {
+      "text": "Buttondown can expand among organizations and non-profits by promoting its 50% discount and unlimited team collaboration without per-seat charges.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F26",
+        "F37"
+      ]
+    },
+    {
+      "text": "Buttondown can target high-volume list owners unhappy with paying for inactive contacts by highlighting active-subscriber billing.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F27"
+      ]
+    }
+  ],
+  "differentiators": [
+    {
+      "text": "Buttondown provides a command-line interface, a webhook-filled REST API, and native Markdown writing.",
+      "type": "fact",
+      "fact_ids": [
+        "F31",
+        "F34",
+        "F35"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Buttondown enforces opt-in tracking and analytics and charges zero per-seat fees when collaborating with teams.",
+      "type": "fact",
+      "fact_ids": [
+        "F37",
+        "F39"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Kit offers access to physical recording studios across the country for its creators.",
+      "type": "fact",
+      "fact_ids": [
+        "F16"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Kit connects to AI tools via Kit MCP to manage tasks like tagging, drafting, and scheduling directly in conversation.",
+      "type": "fact",
+      "fact_ids": [
+        "F6"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "beehiiv distributes podcast episodes automatically to platforms including Spotify and Apple Podcasts.",
+      "type": "fact",
+      "fact_ids": [
+        "F52"
+      ],
+      "company_key": "competitor_2"
+    },
+    {
+      "text": "beehiiv has a native Ad Network that links publishers directly to sponsors.",
+      "type": "fact",
+      "fact_ids": [
+        "F54"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "recommendations": [
+    {
+      "action": "Reposition marketing messages around active-subscriber billing to show how creators save money compared to paying for dead subscribers.",
+      "fact_ids": [
+        "F7",
+        "F27",
+        "F45"
+      ],
+      "priority": "high",
+      "rationale": "Competitors offer larger free tiers, but Buttondown charges strictly for active subscribers, making list maintenance cheaper for established senders."
+    },
+    {
+      "action": "Target engineering organizations, technical creators, and developer teams by highlighting the CLI, REST API, and native Markdown.",
+      "fact_ids": [
+        "F1",
+        "F31",
+        "F34",
+        "F35",
+        "F51"
+      ],
+      "priority": "high",
+      "rationale": "Neither Kit nor beehiiv emphasize developer-focused publishing tools like a terminal CLI or API-driven workflows."
+    },
+    {
+      "action": "Promote team-friendly collaboration features emphasizing zero per-seat fees to win internal newsletters, companies, and HOAs.",
+      "fact_ids": [
+        "F22",
+        "F23",
+        "F37"
+      ],
+      "priority": "medium",
+      "rationale": "Buttondown specifically serves internal company newsletters and HOAs while permitting teams to collaborate without seat charges."
+    },
+    {
+      "action": "Consider expanding the free plan threshold above 100 subscribers to reduce early churn to competitor free plans.",
+      "fact_ids": [
+        "F7",
+        "F24",
+        "F45"
+      ],
+      "priority": "medium",
+      "rationale": "Kit supports 10,000 subscribers for free and beehiiv supports 2,500 for free, placing Buttondown's 100-subscriber limit at a competitive disadvantage."
+    },
+    {
+      "action": "Promote the 24-hour one-click concierge migration guarantee prominently against Kit and beehiiv trial flows.",
+      "fact_ids": [
+        "F17",
+        "F40",
+        "F59"
+      ],
+      "priority": "low",
+      "rationale": "Offering migration completed within one business day provides an immediate hook to switch dissatisfied users from other platforms."
+    }
+  ],
+  "executive_summary": [
+    {
+      "text": "Buttondown competes directly with creator- and publisher-oriented newsletter platforms Kit and beehiiv.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F13",
+        "F20",
+        "F60"
+      ]
+    },
+    {
+      "text": "Kit and beehiiv emphasize creator monetization ecosystems, digital product sales, and network discovery.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F4",
+        "F19",
+        "F53",
+        "F54"
+      ]
+    },
+    {
+      "text": "Buttondown differentiates through developer-friendly tooling, opt-in privacy, flexible audiences including internal teams, and no seat-based charges.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F23",
+        "F34",
+        "F35",
+        "F37",
+        "F39"
+      ]
+    },
+    {
+      "text": "Buttondown faces pricing pressure on free-tier subscriber allowances, where competitors offer significantly higher limits at no charge.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F7",
+        "F24",
+        "F41",
+        "F45"
+      ]
+    }
+  ]
+}

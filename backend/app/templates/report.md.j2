@@ -1,0 +1,70 @@
+{% macro cites(ids) %}{% for c in citations(ids) %} {% if c.url %}[\[{{ c.n }}\]](<{{ c.url }}>){% else %}\[{{ c.n }}\]{% endif %}{% endfor %}{% endmacro %}
+{% macro label(type) %}{{ "_(sourced fact)_" if type == "fact" else "_(AI interpretation)_" }}{% endmacro %}
+{% macro list(items) %}
+{% for s in items %}
+- {{ s.text | md }}{{ cites(s.fact_ids) }} {{ label(s.type) }}
+{% else %}
+- Nothing the collected evidence supports.
+{% endfor %}
+{% endmacro %}
+{% macro by_company(items) %}
+{% for key in keys %}
+
+### {{ r.companies[key] | md }}
+
+{{ list(items | selectattr("company_key", "equalto", key) | list) }}
+{%- endfor %}
+{% endmacro %}
+# Competitive analysis: {{ r.companies.company | md }}
+
+Compared with {{ r.companies.competitor_1 | md }} and {{ r.companies.competitor_2 | md }}.
+
+## Executive summary
+
+{{ list(r.executive_summary) }}
+## Comparison
+
+| Dimension | {% for key in keys %}{{ r.companies[key] | md }} | {% endfor %}What it means (AI interpretation) |
+|---|---|---|---|---|
+{% for row in r.comparison %}
+| **{{ dimensions[row.dimension] }}** | {% for key in keys %}{{ row[key].text | md }}{{ cites(row[key].fact_ids) }} | {% endfor %}{{ row.meaning | md }} |
+{% endfor %}
+
+## Profiles
+{{ by_company(r.profiles) }}
+## Key differentiators
+{{ by_company(r.differentiators) }}
+## Similarities
+
+{{ list(r.similarities) }}
+## Strengths
+{{ by_company(r.strengths) }}
+## Weaknesses
+{{ by_company(r.weaknesses) }}
+## Market gaps and underserved needs
+
+{{ list(r.market_gaps) }}
+## Opportunities
+
+{{ list(r.opportunities) }}
+## Threats
+
+{{ list(r.threats) }}
+## Prioritised recommendations
+
+{% for item in r.recommendations %}
+{{ loop.index }}. **{{ item.priority | capitalize }}: {{ item.action | md }}** {{ item.rationale | md }}{{ cites(item.fact_ids) }} {{ label("interpretation") }}
+{% endfor %}
+
+## Sources
+
+{% for s in r.sources %}
+{{ loop.index }}. {% if s.url %}[{{ (s.title or s.url) | md }}](<{{ s.url }}>) ({{ r.companies[s.company_key] | md }}, read {{ s.fetched_at[:10] }}){% else %}Description provided by the customer, not independently checked{% endif %}
+
+{% endfor %}
+
+## Limitations
+
+{% for item in r.limitations %}
+- {{ item | md }}
+{% endfor %}

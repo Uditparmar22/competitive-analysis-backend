@@ -1,0 +1,8 @@
+{
+  "company": { "name": "Plausible Analytics", "website": "https://plausible.io" },
+  "competitors": [
+    { "name": "Fathom Analytics", "website": "https://usefathom.com" },
+    { "name": "Ghost Analytics", "website": "https://this-competitor-does-not-exist-4821.com" }
+  ],
+  "recipient_email": "manager-a@example.com"
+}

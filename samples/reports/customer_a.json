@@ -1,0 +1,1104 @@
+{
+  "analysis_id": "995ebb9d-55bb-4514-9656-a151a8f5669c",
+  "generated_at": "2026-12-16T12:18:28.617624+00:00",
+  "facts": [
+    {
+      "id": "F1",
+      "quote": "Scroll depth from 1 to 100 percent is tracked automatically on every page.",
+      "dimension": "products_features",
+      "source_id": "S1",
+      "statement": "Scroll depth from 1 to 100 percent is tracked automatically on every page.",
+      "company_key": "company"
+    },
+    {
+      "id": "F2",
+      "quote": "Connect Search Console to see search queries and organic performance directly in your Plausible dashboard.",
+      "dimension": "products_features",
+      "source_id": "S1",
+      "statement": "Connect Search Console to see search queries and organic performance directly in your Plausible dashboard.",
+      "company_key": "company"
+    },
+    {
+      "id": "F3",
+      "quote": "Turn any page into a goal. Automatically track file downloads, form completions and external link clicks.",
+      "dimension": "products_features",
+      "source_id": "S1",
+      "statement": "Turn any page into a goal and automatically track file downloads, form completions, and external link clicks.",
+      "company_key": "company"
+    },
+    {
+      "id": "F4",
+      "quote": "Exclude bots, referrer spam and data center traffic so your stats reflect real human visits, out of the box.",
+      "dimension": "products_features",
+      "source_id": "S1",
+      "statement": "Exclude bots, referrer spam, and data center traffic so stats reflect real human visits out of the box.",
+      "company_key": "company"
+    },
+    {
+      "id": "F5",
+      "quote": "Starter /year /month $9 /month",
+      "dimension": "pricing",
+      "source_id": "S1",
+      "statement": "The Starter plan costs $9 per month.",
+      "company_key": "company"
+    },
+    {
+      "id": "F6",
+      "quote": "Growth /year /month $14 /month",
+      "dimension": "pricing",
+      "source_id": "S1",
+      "statement": "The Growth plan costs $14 per month.",
+      "company_key": "company"
+    },
+    {
+      "id": "F7",
+      "quote": "Business /year /month $19 /month",
+      "dimension": "pricing",
+      "source_id": "S1",
+      "statement": "The Business plan costs $19 per month.",
+      "company_key": "company"
+    },
+    {
+      "id": "F8",
+      "quote": "Enterprise Custom Contact us",
+      "dimension": "pricing",
+      "source_id": "S1",
+      "statement": "Enterprise pricing is custom and requires contacting them.",
+      "company_key": "company"
+    },
+    {
+      "id": "F9",
+      "quote": "Plausible is powerful, lightweight analytics. No cookies, just insights.",
+      "dimension": "positioning",
+      "source_id": "S1",
+      "statement": "Plausible is powerful, lightweight analytics offering no cookies and just insights.",
+      "company_key": "company"
+    },
+    {
+      "id": "F10",
+      "quote": "Google Analytics is overkill for most site owners. Plausible gives you clear, useful insights without complexity, training or prior analytics experience.",
+      "dimension": "positioning",
+      "source_id": "S1",
+      "statement": "Plausible gives clear, useful insights without complexity, training, or prior analytics experience.",
+      "company_key": "company"
+    },
+    {
+      "id": "F11",
+      "quote": "Ecommerce SaaS Agencies Creators & publishers Public sector White-label analytics Enterprise",
+      "dimension": "target_customers",
+      "source_id": "S1",
+      "statement": "Target customers include ecommerce, SaaS, agencies, creators and publishers, public sector, white-label analytics, and enterprise.",
+      "company_key": "company"
+    },
+    {
+      "id": "F12",
+      "quote": "Our script is 54 times smaller than Google Analytics. Every visitor that loads your site downloads 135KB less JavaScript.",
+      "dimension": "differentiators",
+      "source_id": "S1",
+      "statement": "The script is 54 times smaller than Google Analytics, saving 135KB of JavaScript per visitor load.",
+      "company_key": "company"
+    },
+    {
+      "id": "F13",
+      "quote": "All visitor data is processed on servers owned by European companies and never leaves the EU.",
+      "dimension": "differentiators",
+      "source_id": "S1",
+      "statement": "All visitor data is processed on European-owned servers and never leaves the EU.",
+      "company_key": "company"
+    },
+    {
+      "id": "F14",
+      "quote": "We have never spent a cent on advertising, affiliates or paid endorsements. Plausible grows because people recommend it when they have no reason to other than that it works.",
+      "dimension": "go_to_market",
+      "source_id": "S3",
+      "statement": "Plausible does not spend money on advertising, affiliates, or paid endorsements, growing instead through word-of-mouth recommendations.",
+      "company_key": "company"
+    },
+    {
+      "id": "F15",
+      "quote": "$15/month Up to 100,000 monthly pageviews",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "$15/month Up to 100,000 monthly pageviews",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F16",
+      "quote": "$25/month Up to 200,000 monthly pageviews",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "$25/month Up to 200,000 monthly pageviews",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F17",
+      "quote": "$45/month Up to 500,000 monthly pageviews",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "$45/month Up to 500,000 monthly pageviews",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F18",
+      "quote": "$60/month Up to 1,000,000 monthly pageviews",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "$60/month Up to 1,000,000 monthly pageviews",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F19",
+      "quote": "$100/month Up to 2,000,000 monthly pageviews",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "$100/month Up to 2,000,000 monthly pageviews",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F20",
+      "quote": "Yearly plans cost 10 times the monthly price.",
+      "dimension": "pricing",
+      "source_id": "S7",
+      "statement": "Yearly plans cost 10 times the monthly price.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F21",
+      "quote": "Visitors from ChatGPT, Claude, Perplexity, Gemini, Copilot and other AI tools get their own tab and their own source, separate from search and campaigns.",
+      "dimension": "products_features",
+      "source_id": "S8",
+      "statement": "Visitors from ChatGPT, Claude, Perplexity, Gemini, Copilot and other AI tools get their own tab and their own source, separate from search and campaigns.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F22",
+      "quote": "Luna, our AI assistant, answers questions about Fathom straight from your dashboard.",
+      "dimension": "products_features",
+      "source_id": "S8",
+      "statement": "Luna, our AI assistant, answers questions about Fathom straight from your dashboard.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F23",
+      "quote": "Mark a launch, a redesign or a press mention on your chart with a milestone.",
+      "dimension": "products_features",
+      "source_id": "S8",
+      "statement": "Mark a launch, a redesign or a press mention on your chart with a milestone.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F24",
+      "quote": "Record newsletter signups, form submissions and purchases as events.",
+      "dimension": "products_features",
+      "source_id": "S8",
+      "statement": "Record newsletter signups, form submissions and purchases as events.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F25",
+      "quote": "Use UTM tags to tell your newsletters, ads and social campaigns apart.",
+      "dimension": "products_features",
+      "source_id": "S8",
+      "statement": "Use UTM tags to tell your newsletters, ads and social campaigns apart.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F26",
+      "quote": "Schedule weekly or monthly emails for yourself, colleagues or clients.",
+      "dimension": "products_features",
+      "source_id": "S8",
+      "statement": "Schedule weekly or monthly emails for yourself, colleagues or clients.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F27",
+      "quote": "The simple, privacy-first alternative to Google Analytics",
+      "dimension": "positioning",
+      "source_id": "S6",
+      "statement": "The simple, privacy-first alternative to Google Analytics",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F28",
+      "quote": "Website analytics for SaaS companies European companies Agencies",
+      "dimension": "positioning",
+      "source_id": "S6",
+      "statement": "Website analytics for SaaS companies European companies Agencies",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F29",
+      "quote": "We’re happily small tech",
+      "dimension": "positioning",
+      "source_id": "S9",
+      "statement": "We’re happily small tech",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F30",
+      "quote": "Fortune 100s, pioneers of the Open Web, Premier League football clubs, banks, and governments around the world all use our software",
+      "dimension": "target_customers",
+      "source_id": "S6",
+      "statement": "Fortune 100s, pioneers of the Open Web, Premier League football clubs, banks, and governments around the world all use our software",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F31",
+      "quote": "Not to mention loads of small and mighty companies are Fathom customers as well.",
+      "dimension": "target_customers",
+      "source_id": "S6",
+      "statement": "Not to mention loads of small and mighty companies are Fathom customers as well.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F32",
+      "quote": "thousands of companies, from bootstrapped software companies to Fortune 100s, trust Fathom for their website analytics.",
+      "dimension": "target_customers",
+      "source_id": "S8",
+      "statement": "thousands of companies, from bootstrapped software companies to Fortune 100s, trust Fathom for their website analytics.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F33",
+      "quote": "grown to serve thousands of customers worldwide and become the leader in privacy-first software.",
+      "dimension": "target_customers",
+      "source_id": "S9",
+      "statement": "grown to serve thousands of customers worldwide and become the leader in privacy-first software.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F34",
+      "quote": "We keep your analytics history for as long as you’re a customer.",
+      "dimension": "differentiators",
+      "source_id": "S6",
+      "statement": "We keep your analytics history for as long as you’re a customer.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F35",
+      "quote": "Our entire company is built on putting digital privacy first. Your EU traffic is automatically routed through European-owned infrastructure",
+      "dimension": "differentiators",
+      "source_id": "S6",
+      "statement": "Our entire company is built on putting digital privacy first. Your EU traffic is automatically routed through European-owned infrastructure",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F36",
+      "quote": "Start with a 7-day free trial, then pricing starts at $15/month.",
+      "dimension": "go_to_market",
+      "source_id": "S6",
+      "statement": "Start with a 7-day free trial, then pricing starts at $15/month.",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "F37",
+      "quote": "Filter by country, referrer, UTM parameters, device type, browser, and more.",
+      "dimension": "products_features",
+      "source_id": "S13",
+      "statement": "Filter by country, referrer, UTM parameters, device type, browser, and more.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F38",
+      "quote": "Track button clicks, form submissions, downloads, and custom interactions. Automated events script included.",
+      "dimension": "products_features",
+      "source_id": "S13",
+      "statement": "Track button clicks, form submissions, downloads, and custom interactions with an included automated events script.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F39",
+      "quote": "Define what success looks like and track it. Create multi-step funnels to see where visitors drop off in your conversion flow.",
+      "dimension": "products_features",
+      "source_id": "S13",
+      "statement": "Define what success looks like, track it, and create multi-step funnels to see where visitors drop off in your conversion flow.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F40",
+      "quote": "Weekly or monthly reports delivered to your inbox.",
+      "dimension": "products_features",
+      "source_id": "S13",
+      "statement": "Get weekly or monthly reports delivered to your inbox.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F41",
+      "quote": "Display live visitor stats on your website.",
+      "dimension": "products_features",
+      "source_id": "S13",
+      "statement": "Display live visitor stats on your website.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F42",
+      "quote": "Download as CSV or use our APIs.",
+      "dimension": "products_features",
+      "source_id": "S13",
+      "statement": "Download data as CSV or use APIs.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F43",
+      "quote": "$20 /month",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "Pricing starts at $20 per month.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F44",
+      "quote": "Includes 1 user +$20/mo per extra user",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "Plans include 1 user with an additional charge of $20 per month for each extra user.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F45",
+      "quote": "Free for hobby sites\n1 user 5 websites\n1 month history The Free plan keeps the latest month of analytics data in your dashboard. Badge required",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "The free plan for hobby sites includes 1 user, 5 websites, and 1 month of history, requiring a badge.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F46",
+      "quote": "The 14-day self-serve trial lets you explore Simple Analytics on your own. The free 30-day proof of concept is an assisted evaluation alongside GA4.",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "There is a 14-day self-serve trial and a free 30-day proof of concept for assisted evaluation alongside GA4.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F47",
+      "quote": "Enterprise pricing is quoted for your requirements.",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "Enterprise pricing is provided via custom quote based on requirements.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F48",
+      "quote": "Bills from $500 can be paid via bank transfers and cost an additional 10% in banking and service fees.",
+      "dimension": "pricing",
+      "source_id": "S12",
+      "statement": "Bills from $500 can be paid via bank transfers with an additional 10% banking and service fee.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F49",
+      "quote": "A focused web analytics tool for teams that need the full picture without tracking people.",
+      "dimension": "positioning",
+      "source_id": "S11",
+      "statement": "Simple Analytics is positioned as a focused web analytics tool for teams that need the full picture without tracking people.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F50",
+      "quote": "Teams use it for three jobs: an independent count next to GA4, a simpler replacement for Google Analytics, or analytics without personal data from day one.",
+      "dimension": "positioning",
+      "source_id": "S14",
+      "statement": "Teams use Simple Analytics for an independent count next to GA4, a simpler replacement for Google Analytics, or analytics without personal data from day one.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F51",
+      "quote": "Simple Analytics is a privacy-first web analytics tool that shows website owners and marketing teams their pageviews, referrers, campaigns and events, without cookies or personal data.",
+      "dimension": "positioning",
+      "source_id": "S15",
+      "statement": "Simple Analytics is a privacy-first web analytics tool showing pageviews, referrers, campaigns, and events without cookies or personal data.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F52",
+      "quote": "Measure traffic without relying on Consent Mode modeling. Simple Analytics gives you an independent, observed dataset to compare with GA4, even when visitors reject consent.",
+      "dimension": "differentiators",
+      "source_id": "S11",
+      "statement": "It measures traffic without relying on Consent Mode modeling, providing an independent dataset to compare with GA4 even when consent is rejected.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F53",
+      "quote": "A single script under 5 KB. No impact on your page speed.",
+      "dimension": "differentiators",
+      "source_id": "S15",
+      "statement": "The product uses a single script under 5 KB that does not impact page speed.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F54",
+      "quote": "No cookies, localStorage, or similar browser storage. No IP address collection or storage. No visitor IDs, user profiles, or cross-site identifiers.",
+      "dimension": "differentiators",
+      "source_id": "S11",
+      "statement": "It collects no cookies, localStorage, IP addresses, visitor IDs, user profiles, or cross-site identifiers.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F55",
+      "quote": "Simple Analytics helps analysts in agencies , enterprise teams , and white-label partners recover visibility into pageviews, clicks, events, and campaign traffic lost through consent banners, blockers, and privacy restrictions.",
+      "dimension": "target_customers",
+      "source_id": "S11",
+      "statement": "Simple Analytics helps analysts in agencies, enterprise teams, and white-label partners recover visibility into traffic lost through privacy restrictions.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F56",
+      "quote": "Small businesses and makers who wanted their traffic numbers without the complexity.",
+      "dimension": "target_customers",
+      "source_id": "S14",
+      "statement": "Target customers include small businesses and makers wanting traffic numbers without complexity.",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "F57",
+      "quote": "Startups, non-profits and publishers who never wanted to collect personal data about their visitors.",
+      "dimension": "target_customers",
+      "source_id": "S14",
+      "statement": "Target customers include startups, non-profits, and publishers who never wanted to collect personal data.",
+      "company_key": "competitor_2"
+    }
+  ],
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://plausible.io/",
+      "kind": "web",
+      "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S2",
+      "url": "https://plausible.io/features",
+      "kind": "web",
+      "title": "What you can do with Plausible | Plausible Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S3",
+      "url": "https://plausible.io/about",
+      "kind": "web",
+      "title": "About | Plausible Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S4",
+      "url": "https://plausible.io/paid-analytics-vs-free-ga",
+      "kind": "web",
+      "title": "Why pay for an analytics tool when Google Analytics is free? | Plausible Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S5",
+      "url": "https://plausible.io/blog",
+      "kind": "web",
+      "title": "The Plausible Blog | Plausible Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "company"
+    },
+    {
+      "id": "S6",
+      "url": "https://usefathom.com/",
+      "kind": "web",
+      "title": "Fathom Analytics: Privacy-First Google Analytics Alternative",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S7",
+      "url": "https://usefathom.com/pricing",
+      "kind": "web",
+      "title": "Pricing: plans from $15/month - Fathom Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S8",
+      "url": "https://usefathom.com/features",
+      "kind": "web",
+      "title": "Website Analytics Features - Fathom Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S9",
+      "url": "https://usefathom.com/about",
+      "kind": "web",
+      "title": "About Fathom Analytics: Independent and Self-Funded",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S10",
+      "url": "https://usefathom.com/blog",
+      "kind": "web",
+      "title": "News and updates from Fathom - Fathom Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_1"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.simpleanalytics.com/",
+      "kind": "web",
+      "title": "Simple Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.simpleanalytics.com/pricing",
+      "kind": "web",
+      "title": "Pricing - Simple Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S13",
+      "url": "https://www.simpleanalytics.com/features",
+      "kind": "web",
+      "title": "Features - Simple Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S14",
+      "url": "https://www.simpleanalytics.com/customers",
+      "kind": "web",
+      "title": "Customer stories - Simple Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_2"
+    },
+    {
+      "id": "S15",
+      "url": "https://www.simpleanalytics.com/about",
+      "kind": "web",
+      "title": "About Simple Analytics",
+      "fetched_at": "2026-12-16T12:16:56.195000Z",
+      "company_key": "competitor_2"
+    }
+  ],
+  "threats": [
+    {
+      "text": "Fathom Analytics captures market attention with specialized features such as dedicated AI traffic sources and its Luna AI assistant.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F21",
+        "F22"
+      ]
+    },
+    {
+      "text": "Simple Analytics actively targets GA4 users by promoting side-by-side evaluation proofs of concept and independent data verification without Consent Mode.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F46",
+        "F52"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "text": "Plausible Analytics provides lightweight, privacy-focused analytics without cookies or complex dashboards.",
+      "type": "fact",
+      "fact_ids": [
+        "F9",
+        "F10"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Plausible Analytics processes all visitor data on European-owned servers within the EU.",
+      "type": "fact",
+      "fact_ids": [
+        "F13"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Plausible Analytics maintains a pricing structure starting at $9 per month for its Starter tier.",
+      "type": "fact",
+      "fact_ids": [
+        "F5"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Fathom Analytics offers privacy-first analytics starting at $15 per month for up to 100,000 monthly pageviews.",
+      "type": "fact",
+      "fact_ids": [
+        "F15",
+        "F27"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Fathom Analytics features specialized capabilities such as tracking visitors from AI tools like ChatGPT and an embedded AI assistant named Luna.",
+      "type": "fact",
+      "fact_ids": [
+        "F21",
+        "F22"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Simple Analytics offers privacy-first analytics starting at $20 per month with multi-step funnels and automated event tracking.",
+      "type": "fact",
+      "fact_ids": [
+        "F38",
+        "F39",
+        "F43"
+      ],
+      "company_key": "competitor_2"
+    },
+    {
+      "text": "Simple Analytics provides a free tier for hobby sites and a 30-day proof of concept for side-by-side evaluation with GA4.",
+      "type": "fact",
+      "fact_ids": [
+        "F45",
+        "F46"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "companies": {
+    "company": "Plausible Analytics",
+    "competitor_1": "Fathom Analytics",
+    "competitor_2": "Simple Analytics"
+  },
+  "strengths": [
+    {
+      "text": "Plausible Analytics provides lower starting pricing ($9 per month) than Fathom ($15 per month) and Simple Analytics ($20 per month).",
+      "type": "interpretation",
+      "fact_ids": [
+        "F5",
+        "F15",
+        "F43"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Plausible Analytics processes all visitor data exclusively on European-owned servers within the EU.",
+      "type": "fact",
+      "fact_ids": [
+        "F13"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Fathom Analytics retains analytics history for the entire duration of a customer's account.",
+      "type": "fact",
+      "fact_ids": [
+        "F34"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Simple Analytics provides multi-step funnel tracking and independent traffic verification without Consent Mode modeling.",
+      "type": "fact",
+      "fact_ids": [
+        "F39",
+        "F52"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "comparison": [
+    {
+      "company": {
+        "text": "Automatically tracks scroll depth from 1 to 100 percent, connects directly to Search Console, and automatically tracks file downloads, form completions, and link clicks while filtering bot traffic.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ]
+      },
+      "meaning": "Plausible delivers strong out-of-the-box tracking automation and search engine insights, while competitors differentiate through AI features or multi-step funnel analysis. The customer can leverage its Search Console integration to attract organic-search-focused site owners.",
+      "dimension": "products_features",
+      "competitor_1": {
+        "text": "Tracks AI visitors from tools like ChatGPT separately, features an AI assistant named Luna, allows milestone marking on charts, tracks events, uses UTM tags, and sends scheduled email reports.",
+        "fact_ids": [
+          "F21",
+          "F22",
+          "F23",
+          "F24",
+          "F25",
+          "F26"
+        ]
+      },
+      "competitor_2": {
+        "text": "Offers filtering by country and device, an automated events script, multi-step funnels, email reports, live visitor website stats display, and CSV exports or APIs.",
+        "fact_ids": [
+          "F37",
+          "F38",
+          "F39",
+          "F40",
+          "F41",
+          "F42"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Target customers include ecommerce, SaaS, agencies, creators and publishers, public sector, white-label analytics, and enterprise.",
+        "fact_ids": [
+          "F11"
+        ]
+      },
+      "meaning": "All three providers overlap across agencies, publishers, and enterprises. Plausible can focus on white-label and creator market segments where lower entry pricing provides a competitive edge.",
+      "dimension": "target_customers",
+      "competitor_1": {
+        "text": "Serves Fortune 100s, Open Web pioneers, Premier League football clubs, banks, governments, bootstrapped software companies, and small companies.",
+        "fact_ids": [
+          "F30",
+          "F31",
+          "F32",
+          "F33"
+        ]
+      },
+      "competitor_2": {
+        "text": "Targets analysts in agencies, enterprise teams, white-label partners, small businesses, makers, startups, non-profits, and publishers.",
+        "fact_ids": [
+          "F55",
+          "F56",
+          "F57"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Starter plan is $9 per month, Growth is $14 per month, Business is $19 per month, and Enterprise requires custom contact.",
+        "fact_ids": [
+          "F5",
+          "F6",
+          "F7",
+          "F8"
+        ]
+      },
+      "meaning": "Plausible offers a significantly lower entry price point ($9/mo) compared to Fathom ($15/mo) and Simple Analytics ($20/mo), and does not charge extra per user seats like Simple Analytics.",
+      "dimension": "pricing",
+      "competitor_1": {
+        "text": "$15/month Up to 100,000 monthly pageviews. $25/month Up to 200,000 monthly pageviews. $45/month Up to 500,000 monthly pageviews. $60/month Up to 1,000,000 monthly pageviews.",
+        "fact_ids": [
+          "F15",
+          "F16",
+          "F17",
+          "F18"
+        ]
+      },
+      "competitor_2": {
+        "text": "Starts at $20 per month with 1 user included (+$20/mo per extra user). Free plan available for hobby sites with a badge. Enterprise quotes available, and bank transfer bills over $500 incur a 10% fee.",
+        "fact_ids": [
+          "F43",
+          "F44",
+          "F45",
+          "F47",
+          "F48"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Positioned as powerful, lightweight analytics with no cookies, offering clear insights without complexity, training, or prior analytics experience.",
+        "fact_ids": [
+          "F9",
+          "F10"
+        ]
+      },
+      "meaning": "Plausible positions itself on extreme simplicity and ease of use compared to Google Analytics overkill, while competitors position around dual-running with GA4 or privacy-first software scaling.",
+      "dimension": "positioning",
+      "competitor_1": {
+        "text": "Positioned as a simple, privacy-first alternative to Google Analytics for SaaS, European companies, and agencies, highlighting its identity as happily small tech.",
+        "fact_ids": [
+          "F27",
+          "F28",
+          "F29"
+        ]
+      },
+      "competitor_2": {
+        "text": "Positioned as a focused web analytics tool for teams needing the full picture without tracking people, functioning as an independent count next to GA4.",
+        "fact_ids": [
+          "F49",
+          "F50",
+          "F51"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Script is 54 times smaller than Google Analytics, saving 135KB of JavaScript per visitor load, with all data processed on European-owned servers in the EU.",
+        "fact_ids": [
+          "F12",
+          "F13"
+        ]
+      },
+      "meaning": "Plausible emphasizes strict European ownership and data residency along with specific script reduction metrics (135KB saved), complementing its privacy promises.",
+      "dimension": "differentiators",
+      "competitor_1": {
+        "text": "Keeps analytics history for as long as you are a customer and automatically routes EU traffic through European-owned infrastructure.",
+        "fact_ids": [
+          "F34",
+          "F35"
+        ]
+      },
+      "competitor_2": {
+        "text": "Measures traffic without Consent Mode modeling to provide an independent dataset against GA4, using a single script under 5 KB with zero browser storage or IP collection.",
+        "fact_ids": [
+          "F52",
+          "F53",
+          "F54"
+        ]
+      }
+    },
+    {
+      "company": {
+        "text": "Grows strictly through organic word-of-mouth recommendations, spending zero on advertising, affiliates, or paid endorsements.",
+        "fact_ids": [
+          "F14"
+        ]
+      },
+      "meaning": "Plausible relies purely on word-of-mouth growth without paid acquisition, whereas competitors leverage structured trials, proof-of-concept setups alongside GA4, or free badge tiers.",
+      "dimension": "go_to_market",
+      "competitor_1": {
+        "text": "Uses a 7-day free trial leading into monthly subscription tiers starting at $15/month.",
+        "fact_ids": [
+          "F36"
+        ]
+      },
+      "competitor_2": {
+        "text": "Offers a 14-day self-serve trial, a free 30-day proof of concept alongside GA4, and a free badge-required tier for hobby sites.",
+        "fact_ids": [
+          "F45",
+          "F46"
+        ]
+      }
+    }
+  ],
+  "priorities": [
+    "pricing",
+    "features",
+    "positioning"
+  ],
+  "weaknesses": [
+    {
+      "text": "Plausible Analytics refrains from paid advertising or affiliate channels, which limits outreach strictly to word-of-mouth growth.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F14"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Fathom Analytics has a higher entry base price of $15 per month compared to Plausible Analytics' $9 per month Starter tier.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F5",
+        "F15"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Simple Analytics charges $20 per month per additional user and imposes a 10% fee on bank transfers over $500.",
+      "type": "fact",
+      "fact_ids": [
+        "F44",
+        "F48"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "limitations": [
+    "Research covers each company's official website only, so it reflects what the companies say about themselves.",
+    "Pages are read without running JavaScript, so content loaded by scripts may be missing.",
+    "Only the first part of https://plausible.io/blog was read because the page is long.",
+    "Only the first part of https://usefathom.com/ was read because the page is long.",
+    "4 extracted fact(s) were dropped because their quote was not found on the page."
+  ],
+  "market_gaps": [
+    {
+      "text": "None of the reviewed pages mention automated AI search tracking combined directly with Google Search Console performance in a single privacy-first dashboard.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F2",
+        "F21"
+      ]
+    },
+    {
+      "text": "While Simple Analytics offers multi-step funnels and Fathom tracks AI sources, a combined low-cost entry solution with funnels and Search Console metrics represents an unserved gap.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F2",
+        "F5",
+        "F21",
+        "F39"
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "text": "Plausible Analytics, Fathom Analytics, and Simple Analytics all position their products as privacy-first alternatives to Google Analytics that operate without cookies.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F9",
+        "F27",
+        "F51"
+      ]
+    },
+    {
+      "text": "Both Plausible Analytics and Fathom Analytics route or process EU traffic using European-owned server infrastructure.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F13",
+        "F35"
+      ]
+    },
+    {
+      "text": "All three companies target agencies, publishers, and enterprise-level customers within their customer segments.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F11",
+        "F28",
+        "F30",
+        "F55"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "text": "Plausible Analytics can attract budget-conscious SMBs by emphasizing its $9 per month plan against Fathom's $15 per month and Simple Analytics' $20 per month entry points.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F5",
+        "F15",
+        "F43"
+      ]
+    },
+    {
+      "text": "Plausible Analytics can highlight its lack of per-user fees to target growing agency teams deterred by Simple Analytics' $20 per month per extra user charge.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F11",
+        "F44"
+      ]
+    }
+  ],
+  "differentiators": [
+    {
+      "text": "Plausible Analytics features direct integration with Search Console to display search queries directly in the analytics dashboard.",
+      "type": "fact",
+      "fact_ids": [
+        "F2"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Plausible Analytics automatically tracks scroll depth from 1 to 100 percent on every page out of the box.",
+      "type": "fact",
+      "fact_ids": [
+        "F1"
+      ],
+      "company_key": "company"
+    },
+    {
+      "text": "Fathom Analytics isolates AI tool traffic into its own tab and includes an integrated AI assistant named Luna.",
+      "type": "fact",
+      "fact_ids": [
+        "F21",
+        "F22"
+      ],
+      "company_key": "competitor_1"
+    },
+    {
+      "text": "Simple Analytics supports multi-step funnels to track conversion drop-offs and offers live visitor stats displays on websites.",
+      "type": "fact",
+      "fact_ids": [
+        "F39",
+        "F41"
+      ],
+      "company_key": "competitor_2"
+    }
+  ],
+  "recommendations": [
+    {
+      "action": "Highlight the $9/month entry rate in marketing messaging to draw cost-conscious users away from Fathom ($15/mo) and Simple Analytics ($20/mo).",
+      "fact_ids": [
+        "F5",
+        "F15",
+        "F43"
+      ],
+      "priority": "high",
+      "rationale": "Plausible offers a lower entry pricing threshold across all reviewed competitors."
+    },
+    {
+      "action": "Promote team-friendly pricing with no per-seat fees to target agencies and enterprise teams.",
+      "fact_ids": [
+        "F11",
+        "F44"
+      ],
+      "priority": "high",
+      "rationale": "Simple Analytics charges an extra $20 per month per additional user, giving Plausible a cost advantage for multi-user teams."
+    },
+    {
+      "action": "Emphasize Search Console integration and automated 1-100% scroll depth tracking as key organic performance features.",
+      "fact_ids": [
+        "F1",
+        "F2"
+      ],
+      "priority": "medium",
+      "rationale": "These features provide direct search insights and engagement details directly in the dashboard out of the box."
+    },
+    {
+      "action": "Leverage EU server location and European ownership assurances when competing for privacy-conscious European clients.",
+      "fact_ids": [
+        "F13"
+      ],
+      "priority": "medium",
+      "rationale": "Plausible guarantees that all data is processed on European-owned servers in the EU."
+    }
+  ],
+  "executive_summary": [
+    {
+      "text": "Plausible Analytics offers tiered pricing starting at $9 per month for its Starter plan, $14 per month for Growth, and $19 per month for Business.",
+      "type": "fact",
+      "fact_ids": [
+        "F5",
+        "F6",
+        "F7"
+      ]
+    },
+    {
+      "text": "Fathom Analytics prices its service by pageview tiers starting at $15 per month for up to 100,000 pageviews, while Simple Analytics starts at $20 per month.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F15",
+        "F43"
+      ]
+    },
+    {
+      "text": "Plausible Analytics holds a entry price point advantage over Fathom Analytics and Simple Analytics, allowing it to capture budget-sensitive users seeking privacy-first analytics.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F5",
+        "F15",
+        "F43"
+      ]
+    },
+    {
+      "text": "Plausible Analytics focuses its feature set on automated tracking like scroll depth and Search Console integration, whereas competitors emphasize AI assistance or conversion funnels.",
+      "type": "interpretation",
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F22",
+        "F39"
+      ]
+    }
+  ]
+}
