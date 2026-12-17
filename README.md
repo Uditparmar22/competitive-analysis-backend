@@ -96,6 +96,17 @@ curl localhost:8000/deliveries/DELIVERY_ID -H "Authorization: Bearer $KEY"
 
 To add another customer: `docker compose exec backend python -m app.cli "Customer name"`. The API key is shown once.
 
+## Testing with Postman
+
+Import [postman/competitive-analysis.postman_collection.json](postman/competitive-analysis.postman_collection.json). It holds no keys.
+
+1. Run `python3 scripts/demo.py setup` once. It saves the two customers' API keys in `.demo/key_a` and `.demo/key_b`.
+2. Open the collection's **Variables** tab and paste the keys into the **Current value** of `apiKeyA` and `apiKeyB`.
+3. Run the health check and folders 1 to 3 in the Collection Runner. They read each customer's analyses and reports and check isolation: no key or a wrong key gets 401, customer A reading or emailing B's report gets 404, a `customer_id` in the body or a private website gets 422, and `/internal` without the service token gets 401. Nothing is sent and no Gemini quota is used.
+4. Folder 4 starts a real analysis (set `recipientA` first) and sends a real email. Run its requests by hand, one at a time.
+
+Connect email accounts with `scripts/connect_email.py`, not Postman, so no app password is saved in Postman.
+
 ## Tests
 
 ```bash
