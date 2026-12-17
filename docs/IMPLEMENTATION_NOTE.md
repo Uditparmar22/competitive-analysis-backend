@@ -68,10 +68,10 @@ Each report lists the limitations that applied to it.
 
 There are four Gemini calls per analysis:
 
-1. **Extract, once per company** (`gemini-3.5-flash-lite`). Each fact needs an exact quote and its source. A fact is dropped if the quote isn't on the page. Separate calls keep one company's facts from being attributed to another.
-2. **Write, once** (`gemini-3.8-flash`). The model sees only the verified facts and must label each statement as a fact or an interpretation. 
+1. **Extract, once per company** (`gemini-3.5-flash-lite` or `gemini-3.1-flash-lite`). Each fact needs an exact quote and its source. A fact is dropped if the quote isn't on the page. Separate calls keep one company's facts from being attributed to another.
+2. **Write, once** (`gemini-3.8-flash`, falling back to smaller models). The model sees only the verified facts and must label each statement as a fact or an interpretation. 
 
-Free Gemini models are often overloaded. A failed call is retried up to four times, 15 seconds apart, switching between models. Only the calls that failed are repeated. The report's JSON records which models were used.
+Free Gemini models are often overloaded. A failed call is retried every 15 seconds for up to about ten minutes, switching to the next model each time. The larger models also have a small daily limit on the free tier (Gemini reported 20 requests a day for `gemini-3.6-flash`), so they are used only for writing the report. Only the calls that failed are repeated. The report's JSON records which models were used.
 
 The backend then checks the result without relying on n8n or the model:
 
@@ -95,7 +95,7 @@ Page text is untrusted. The model has no tools, so instructions hidden in a page
 | `llm_rate_limited`, `llm_unavailable`, `llm_rejected`, `llm_bad_output` | Gemini problems |
 | `report_invalid` | The report failed the evidence check |
 | `workflow_failed`, `timed_out` | The workflow crashed or never finished |
-| `email_auth_failed` | Gmail rejected the app password |
+| `email_auth_failed` | Gmail rejected the app password. A revoked app password makes Gmail close the connection at login instead of replying 535, so a close at login that repeats on a fresh connection is also counted as rejection; the connection is marked `needs_reauth` |
 | `recipient_rejected`, `email_rejected`, `email_provider_unavailable` | Gmail refused the message or couldn't be reached |
 | `delivery_unconfirmed` | The connection dropped mid-send, so the outcome is unknown |
 

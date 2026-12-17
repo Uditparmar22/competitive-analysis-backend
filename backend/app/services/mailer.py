@@ -13,23 +13,46 @@ class MailError(Exception):
         self.message = message
 
 
-def _login(email: str, app_password: str) -> smtplib.SMTP:
+AUTH_FAILED = (
+    "email_auth_failed",
+    "The email provider rejected this account's app password. Reconnect the account.",
+)
+
+
+def _attempt_login(email: str, app_password: str) -> smtplib.SMTP:
     smtp = None
     try:
         smtp = smtplib.SMTP(settings.smtp_host, settings.smtp_port, timeout=30)
         smtp.starttls(context=ssl.create_default_context())
-        smtp.login(email, app_password)
-        return smtp
-    except smtplib.SMTPAuthenticationError as exc:
-        smtp.close()
-        raise MailError(
-            "email_auth_failed",
-            "The email provider rejected this account's app password. Reconnect the account.",
-        ) from exc
     except (smtplib.SMTPException, OSError) as exc:
         if smtp:
             smtp.close()
         raise MailError("email_provider_unavailable", "Could not connect to the email provider.") from exc
+    try:
+        smtp.login(email, app_password)
+        return smtp
+    except smtplib.SMTPAuthenticationError as exc:
+        smtp.close()
+        raise MailError(*AUTH_FAILED) from exc
+    except smtplib.SMTPServerDisconnected:
+        # Gmail closes the connection, without a 535 reply, when an app password has been revoked.
+        smtp.close()
+        raise
+    except (smtplib.SMTPException, OSError) as exc:
+        smtp.close()
+        raise MailError("email_provider_unavailable", "Could not connect to the email provider.") from exc
+
+
+def _login(email: str, app_password: str) -> smtplib.SMTP:
+    try:
+        return _attempt_login(email, app_password)
+    except smtplib.SMTPServerDisconnected:
+        pass
+    # One fresh retry, so a dropped connection is only read as a rejected password if it repeats.
+    try:
+        return _attempt_login(email, app_password)
+    except smtplib.SMTPServerDisconnected as exc:
+        raise MailError(*AUTH_FAILED) from exc
 
 
 def verify(email: str, app_password: str) -> None:

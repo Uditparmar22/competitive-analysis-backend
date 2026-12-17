@@ -1,13 +1,13 @@
 // Keep only facts whose quote really is on the page, then prepare the synthesis request.
 // Tried in turn, strongest first.
-const SYNTHESIS_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-3.6-flash'];
+const SYNTHESIS_MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.1-flash-lite', 'gemini-3.5-flash-lite'];
 const body = $('Webhook').first().json.body;
 const companies = [body.company, ...body.competitors];
 const { sources, limitations } = $('Collect evidence').first().json;
 
 // Retried companies arrive in later runs of the Gemini node, so gather the answers from every run.
 const responses = [];
-for (let run = 0; run < 5; run += 1) {
+for (let run = 0; run < MAX_ATTEMPTS; run += 1) {
   try {
     responses.push(...$('Gemini: extract facts').all(0, run).map((item) => item.json));
   } catch {

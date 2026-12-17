@@ -136,6 +136,34 @@ def test_smtp_errors_map_to_useful_codes(monkeypatch, error, code):
     assert caught.value.code == code
 
 
+@pytest.mark.parametrize("login_errors, code", [
+    ([smtplib.SMTPAuthenticationError(535, b"bad")], "email_auth_failed"),
+    # Gmail closes the connection instead of replying 535 when an app password is revoked.
+    ([smtplib.SMTPServerDisconnected(), smtplib.SMTPServerDisconnected()], "email_auth_failed"),
+    ([smtplib.SMTPServerDisconnected(), None], None),
+    ([TimeoutError()], "email_provider_unavailable"),
+])
+def test_login_errors_map_to_useful_codes(monkeypatch, login_errors, code):
+    attempts = iter(login_errors)
+
+    class FakeSmtp:
+        def __init__(self, *args, **kwargs): pass
+        def starttls(self, context): pass
+        def login(self, *args):
+            error = next(attempts)
+            if error:
+                raise error
+        def close(self): pass
+        def send_message(self, *args, **kwargs): pass
+    monkeypatch.setattr(smtplib, "SMTP", FakeSmtp)
+    if code is None:
+        mailer.send("a@gmail.com", "secret", None)
+        return
+    with pytest.raises(mailer.MailError) as caught:
+        mailer.send("a@gmail.com", "secret", None)
+    assert caught.value.code == code
+
+
 @pytest.mark.parametrize("website", [
     "http://localhost/", "http://backend:8000/", "http://127.0.0.1/", "http://169.254.169.254/latest",
     "http://[::1]/", "http://2130706433/", "ftp://rival.com", "https://user:pw@rival.com",

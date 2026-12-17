@@ -1,6 +1,7 @@
 // Turn fetched pages into numbered sources, then prepare one fact-extraction request per company.
-// Tried in turn, because free-tier models are often overloaded.
-const EXTRACT_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.6-flash'];
+// Tried in turn, because free-tier models are often overloaded. The larger models have a small
+// daily limit on the free tier, so they are kept for writing the report.
+const EXTRACT_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'];
 const body = $('Webhook').first().json.body;
 const companies = [body.company, ...body.competitors];
 const fetchedAt = new Date().toISOString();

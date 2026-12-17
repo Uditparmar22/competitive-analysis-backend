@@ -5,6 +5,7 @@ const DIMENSIONS = ['products_features', 'target_customers', 'pricing', 'positio
 const MAX_LINKS = 4;
 const MAX_PAGE_CHARS = 12000;
 const MIN_PAGE_CHARS = 200;
+const MAX_ATTEMPTS = 12; // per Gemini step; also used by build.js
 
 /** Text of a robots.txt response. null means unreachable, which RFC 9309 treats as "do not crawl". */
 function robotsText(response) {
@@ -172,4 +173,4 @@ function geminiRequest(instructions, input, schema) {
   };
 }
 // --- end of shared code ---
-module.exports = { robotsText, robotsAllows, htmlToText, pageTitle, pickLinks, readPage, normalise, readGemini };
+module.exports = { MAX_ATTEMPTS, robotsText, robotsAllows, htmlToText, pageTitle, pickLinks, readPage, normalise, readGemini };

@@ -2,6 +2,7 @@
 // Assembles workflows/competitive-analysis.json from src/*.js. Run: node n8n/build.js
 const fs = require('node:fs');
 const path = require('node:path');
+const { MAX_ATTEMPTS } = require('./src/lib.js');
 
 const source = (name) => fs.readFileSync(path.join(__dirname, 'src', name), 'utf8');
 const lib = source('lib.js').split('// --- end of shared code ---')[0];
@@ -70,8 +71,10 @@ function callGemini(name, [x, y]) {
 
   const retry = `Retry? (${name})`;
   const wait = `Wait (${name})`;
-  // Up to 5 attempts. A 4xx error other than 429 won't fix itself, so it isn't retried.
-  const retryable = `={{ $runIndex < 4 && !/^4(?!29)\\d\\d/.test($json.error.message || '') }}`;
+  // Retry for up to 10 minutes after the research finished, which fits the backend's 15-minute deadline.
+  // A 4xx error other than 429 won't fix itself, so it isn't retried.
+  const inTime = "Date.now() - Date.parse($('Collect evidence').first().json.sources[0].fetched_at) < 600000";
+  const retryable = `={{ $runIndex < ${MAX_ATTEMPTS - 1} && ${inTime} && !/^4(?!29)\\d\\d/.test($json.error.message || '') }}`;
   add(retry, 'if', 2.2, [x, y + 240], { conditions: equals(retryable, '', 'boolean'), options: {} });
   add(wait, 'wait', 1.1, [x - 110, y + 420], { resume: 'timeInterval', amount: 15, unit: 'seconds' }, { webhookId: wait.toLowerCase().replace(/[^a-z]+/g, '-') });
   connect(name, retry, 1);
